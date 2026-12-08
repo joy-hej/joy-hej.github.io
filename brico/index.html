@@ -4,21 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Brico rollator</title>
-    <link rel="icon" href="data:," />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-DjjlEcnP.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BbKv9Cw2.css">
+    <script type="module" crossorigin src="./assets/index-Blp0L8S1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CKtCaq-f.css">
   </head>
   <body>
     <main class="layout">
       <section class="stage" id="stage">
         <div class="loading" id="loading"><span>Loading model</span><div class="bar"><i id="loadbar"></i></div></div>
         <div class="tooltip" id="tooltip" hidden></div>
+        <div class="step-pop" id="step-pop" role="status" hidden></div>
         <div class="stage-controls" id="stage-controls"></div>
-        <div class="stage-hint">Drag to rotate · right-drag to pan · scroll to zoom · drag a front wheel to swivel it</div>
+        <div class="drawing" id="drawing" hidden></div>
+        <div class="view-bar" id="view-bar" role="toolbar" aria-label="View"></div>
+        <div class="stage-hint" id="stage-hint"></div>
       </section>
-      <a href="#/" class="wordmark">Brico</a>
+      <a href="#/" class="wordmark"><img src="./logo.svg" alt="Brico" width="95" height="28" /></a>
       <aside class="sidebar" id="sidebar">
         <nav class="crumbs" id="crumbs"></nav>
         <div class="panel" id="panel"></div>

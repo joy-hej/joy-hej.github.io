@@ -1,0 +1,3280 @@
+{
+ "source": "Final Assembly - Joint Rework (linked)",
+ "units": "mm",
+ "up": "z",
+ "parts": [
+  {
+   "key": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "fusionName": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain",
+   "partNumber": "HB ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain",
+   "fusionDescription": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5",
+   "fusionMaterial": [
+    "Steel Grade 2, Plain"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -7.14,
+    -8.24,
+    -38.1
+   ],
+   "boxMax": [
+    7.14,
+    8.24,
+    6.81
+   ],
+   "size": [
+    14.28,
+    16.48,
+    44.91
+   ],
+   "volumeCm3": 3.815,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "cross-tubes",
+   "fusionName": "Cross Tubes",
+   "partNumber": "2026-11-22-15-24-43-083",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -228.6,
+    -12.7,
+    -12.7
+   ],
+   "boxMax": [
+    228.6,
+    12.7,
+    12.7
+   ],
+   "size": [
+    457.2,
+    25.4,
+    25.4
+   ],
+   "volumeCm3": 52.679,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "saddle-end",
+   "fusionName": "Saddle End",
+   "partNumber": "2026-11-17-05-34-01-644-902",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -12.7,
+    -12.7,
+    -7.62
+   ],
+   "boxMax": [
+    12.7,
+    12.7,
+    25.4
+   ],
+   "size": [
+    25.4,
+    25.4,
+    33.02
+   ],
+   "volumeCm3": 7.966,
+   "colour": "#f6f6f3"
+  },
+  {
+   "key": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "fusionName": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain",
+   "partNumber": "CBHMSN ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain",
+   "fusionDescription": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16",
+   "fusionMaterial": [
+    "Steel Grade 2H, Plain"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -7.94,
+    -9.17,
+    0.0
+   ],
+   "boxMax": [
+    7.94,
+    9.17,
+    6.53
+   ],
+   "size": [
+    15.88,
+    18.34,
+    6.53
+   ],
+   "volumeCm3": 1.085,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "side-tubes",
+   "fusionName": "Side Tubes",
+   "partNumber": "2026-11-22-15-18-31-092",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -12.7,
+    -12.7,
+    0.0
+   ],
+   "boxMax": [
+    252.3,
+    12.7,
+    551.29
+   ],
+   "size": [
+    265.0,
+    25.4,
+    551.29
+   ],
+   "volumeCm3": 70.241,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "flat-end",
+   "fusionName": "Flat End",
+   "partNumber": "2026-11-22-04-08-04-771-330",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 2,
+   "boxMin": [
+    -12.7,
+    -12.7,
+    -7.62
+   ],
+   "boxMax": [
+    12.7,
+    12.7,
+    38.1
+   ],
+   "size": [
+    25.4,
+    25.4,
+    45.72
+   ],
+   "volumeCm3": 12.787,
+   "colour": "#f6f6f3"
+  },
+  {
+   "key": "wheel-forks",
+   "fusionName": "Wheel Forks",
+   "partNumber": "2026-11-07-19-23-35-625",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 2,
+   "boxMin": [
+    -33.97,
+    -25.0,
+    -22.01
+   ],
+   "boxMax": [
+    33.97,
+    114.69,
+    105.03
+   ],
+   "size": [
+    67.94,
+    139.69,
+    127.04
+   ],
+   "volumeCm3": 329.544,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "plain-washer-asme-b18-22m-12-n-steel-100-hv-plain",
+   "fusionName": "Plain Washer ASME B18.22M - 12 N Steel 100 HV Plain",
+   "partNumber": "PW ASME B18.22M - 12 N Steel 100 HV Plain",
+   "fusionDescription": "Plain Washer ASME B18.22M - 12 N",
+   "fusionMaterial": [
+    "Steel 100 HV, Plain"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -12.7,
+    -12.7,
+    0.0
+   ],
+   "boxMax": [
+    12.7,
+    12.7,
+    2.8
+   ],
+   "size": [
+    25.4,
+    25.4,
+    2.8
+   ],
+   "volumeCm3": 1.03,
+   "colour": "#cbcbcb"
+  },
+  {
+   "key": "handle-tubes",
+   "fusionName": "Handle Tubes",
+   "partNumber": "2026-11-22-15-29-23-690",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -11.11,
+    -11.11,
+    0.0
+   ],
+   "boxMax": [
+    60.42,
+    11.11,
+    550.74
+   ],
+   "size": [
+    71.53,
+    22.22,
+    550.74
+   ],
+   "volumeCm3": 38.199,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "hinge-slot",
+   "fusionName": "Hinge slot",
+   "partNumber": "2026-10-28-20-33-15-099",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -50.8,
+    0.0,
+    -12.7
+   ],
+   "boxMax": [
+    50.8,
+    1.59,
+    12.7
+   ],
+   "size": [
+    101.6,
+    1.59,
+    25.4
+   ],
+   "volumeCm3": 3.538,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "configuration-1",
+   "fusionName": "Configuration 1",
+   "partNumber": "2026-11-28-06-08-41-753",
+   "fusionDescription": "STEP AP203",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -75.7,
+    -19.0,
+    -75.7
+   ],
+   "boxMax": [
+    75.7,
+    19.0,
+    75.7
+   ],
+   "size": [
+    151.4,
+    38.0,
+    151.4
+   ],
+   "volumeCm3": 239.836,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "hex-bolt-ansi-b18-2-1-1-4-20-unc-x-3-steel-grade-2-plain",
+   "fusionName": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain",
+   "partNumber": "HB ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain",
+   "fusionDescription": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3",
+   "fusionMaterial": [
+    "Steel Grade 2, Plain"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -5.56,
+    -6.42,
+    -76.2
+   ],
+   "boxMax": [
+    5.56,
+    6.42,
+    4.78
+   ],
+   "size": [
+    11.12,
+    12.84,
+    80.98
+   ],
+   "volumeCm3": 2.822,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "fusionName": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain",
+   "partNumber": "CBHMSN ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain",
+   "fusionDescription": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20",
+   "fusionMaterial": [
+    "Steel Grade 2H, Plain"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -5.56,
+    -6.41,
+    0.0
+   ],
+   "boxMax": [
+    5.56,
+    6.41,
+    4.9
+   ],
+   "size": [
+    11.12,
+    12.82,
+    4.9
+   ],
+   "volumeCm3": 0.42,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "fusionName": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain",
+   "partNumber": "DIN 433 - 6.4 Steel 100 HV Plain",
+   "fusionDescription": "Washer DIN 433-1 - 6.4 - A",
+   "fusionMaterial": [
+    "Steel 100 HV, Plain"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -5.5,
+    -5.5,
+    0.0
+   ],
+   "boxMax": [
+    5.5,
+    5.5,
+    1.6
+   ],
+   "size": [
+    11.0,
+    11.0,
+    1.6
+   ],
+   "volumeCm3": 0.101,
+   "colour": "#cbcbcb"
+  },
+  {
+   "key": "bracket-b",
+   "fusionName": "Bracket B",
+   "partNumber": "2026-11-27-21-50-36-200",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -7.5,
+    -1.59,
+    -7.5
+   ],
+   "boxMax": [
+    207.5,
+    0.0,
+    7.5
+   ],
+   "size": [
+    215.0,
+    1.59,
+    15.0
+   ],
+   "volumeCm3": 4.212,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "bracket-a-l",
+   "fusionName": "Bracket A L",
+   "partNumber": "2026-11-28-23-15-16-575-757",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -242.0,
+    -6.35,
+    -10.67
+   ],
+   "boxMax": [
+    7.5,
+    0.0,
+    7.5
+   ],
+   "size": [
+    249.5,
+    6.35,
+    18.17
+   ],
+   "volumeCm3": 6.994,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "bracket-a-r",
+   "fusionName": "Bracket A R",
+   "partNumber": "2026-11-28-23-48-50-439-938",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -7.5,
+    -6.35,
+    -10.67
+   ],
+   "boxMax": [
+    242.0,
+    0.0,
+    7.5
+   ],
+   "size": [
+    249.5,
+    6.35,
+    18.17
+   ],
+   "volumeCm3": 6.994,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "handlebar",
+   "fusionName": "Handlebar",
+   "partNumber": "2026-11-28-17-23-13-158",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -13.25,
+    0.0,
+    -13.25
+   ],
+   "boxMax": [
+    13.25,
+    83.0,
+    15.58
+   ],
+   "size": [
+    26.5,
+    83.0,
+    28.83
+   ],
+   "volumeCm3": 14.771,
+   "colour": "#caafff"
+  },
+  {
+   "key": "hinge-threaded-rod",
+   "fusionName": "Hinge Threaded Rod",
+   "partNumber": "2026-11-28-01-18-58-523",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    0.0,
+    -3.14,
+    -3.14
+   ],
+   "boxMax": [
+    533.4,
+    3.14,
+    3.14
+   ],
+   "size": [
+    533.4,
+    6.28,
+    6.28
+   ],
+   "volumeCm3": 16.556,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "turn-knob-6",
+   "fusionName": "Turn Knob 6",
+   "partNumber": "2026-11-30-22-24-28-516",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -18.43,
+    -19.01,
+    -3.5
+   ],
+   "boxMax": [
+    18.43,
+    16.74,
+    5.83
+   ],
+   "size": [
+    36.86,
+    35.75,
+    9.33
+   ],
+   "volumeCm3": 6.466,
+   "colour": "#a0a0a0"
+  },
+  {
+   "key": "turn-knob-2-copy",
+   "fusionName": "Turn Knob 2 Copy",
+   "partNumber": "2026-12-01-06-22-22-399-870",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -16.92,
+    -17.47,
+    0.0
+   ],
+   "boxMax": [
+    16.92,
+    15.3,
+    12.7
+   ],
+   "size": [
+    33.84,
+    32.77,
+    12.7
+   ],
+   "volumeCm3": 6.955,
+   "colour": "#ffffbc"
+  },
+  {
+   "key": "turn-knob-1",
+   "fusionName": "Turn Knob 1",
+   "partNumber": "2026-11-30-20-26-09-537",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 2,
+   "boxMin": [
+    -19.05,
+    -19.05,
+    -6.35
+   ],
+   "boxMax": [
+    19.05,
+    19.05,
+    6.35
+   ],
+   "size": [
+    38.1,
+    38.1,
+    12.7
+   ],
+   "volumeCm3": 6.445,
+   "colour": "#ff6370"
+  },
+  {
+   "key": "turn-knob-1-copy",
+   "fusionName": "Turn Knob 1 Copy",
+   "partNumber": "2026-12-01-04-54-12-711-179",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -18.98,
+    -19.76,
+    0.0
+   ],
+   "boxMax": [
+    18.98,
+    16.72,
+    12.77
+   ],
+   "size": [
+    37.96,
+    36.48,
+    12.77
+   ],
+   "volumeCm3": 7.442,
+   "colour": "#ffffbc"
+  },
+  {
+   "key": "turn-knob-2-copy-2",
+   "fusionName": "Turn Knob 2 Copy",
+   "partNumber": "2026-12-01-05-04-34-346-808",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -14.59,
+    -13.7,
+    0.0
+   ],
+   "boxMax": [
+    15.21,
+    15.77,
+    7.62
+   ],
+   "size": [
+    29.8,
+    29.47,
+    7.62
+   ],
+   "volumeCm3": 3.396,
+   "colour": "#c9bcff"
+  },
+  {
+   "key": "turn-knob-4",
+   "fusionName": "Turn Knob 4",
+   "partNumber": "2026-11-30-21-57-28-209",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 1,
+   "boxMin": [
+    -14.48,
+    -14.48,
+    -8.89
+   ],
+   "boxMax": [
+    14.48,
+    14.48,
+    8.89
+   ],
+   "size": [
+    28.96,
+    28.96,
+    17.78
+   ],
+   "volumeCm3": 7.921,
+   "colour": "#f7b7ff"
+  },
+  {
+   "key": "turn-knob-5",
+   "fusionName": "Turn Knob 5",
+   "partNumber": "2026-12-01-19-57-55-495",
+   "fusionDescription": "",
+   "fusionMaterial": [
+    "Steel"
+   ],
+   "bodies": 2,
+   "boxMin": [
+    -18.78,
+    -19.1,
+    -11.54
+   ],
+   "boxMax": [
+    18.78,
+    19.1,
+    11.54
+   ],
+   "size": [
+    37.56,
+    38.2,
+    23.08
+   ],
+   "volumeCm3": 10.905,
+   "colour": "#a0a0a0"
+  }
+ ],
+ "subassemblies": [
+  {
+   "key": "cross-tubes-assembly",
+   "fusionName": "Cross Tubes Assembly",
+   "instances": [
+    "Cross Tubes Assembly:1",
+    "Cross Tubes Assembly:2",
+    "Cross Tubes Assembly:3"
+   ]
+  },
+  {
+   "key": "front-tubes-assembly",
+   "fusionName": "Front Tubes Assembly",
+   "instances": [
+    "Front Tubes Assembly:1",
+    "Front Tubes Assembly:2"
+   ]
+  },
+  {
+   "key": "fold-bracket-l",
+   "fusionName": "Fold Bracket L",
+   "instances": [
+    "Fold Bracket L:1"
+   ]
+  },
+  {
+   "key": "fold-bracket-r",
+   "fusionName": "Fold Bracket R",
+   "instances": [
+    "Fold Bracket R:1"
+   ]
+  }
+ ],
+ "occurrences": [
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:1",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:1",
+   "parent": null,
+   "matrix": [
+    1.0,
+    -0.0,
+    -0.000242,
+    -246.5149,
+    0.000242,
+    0.002808,
+    0.999996,
+    231.2968,
+    0.0,
+    -0.999996,
+    0.002808,
+    135.706,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:1+Cross Tubes:1",
+   "part": "cross-tubes",
+   "top": "Cross Tubes Assembly:1",
+   "parent": "Cross Tubes Assembly:1",
+   "matrix": [
+    -0.000242,
+    -0.110832,
+    -0.993839,
+    42.2842,
+    0.999996,
+    0.002764,
+    -0.000552,
+    -25.4199,
+    0.002808,
+    -0.993835,
+    0.110831,
+    134.3811,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:1+Saddle End:1",
+   "part": "saddle-end",
+   "top": "Cross Tubes Assembly:1",
+   "parent": "Cross Tubes Assembly:1",
+   "matrix": [
+    -0.906056,
+    -0.423157,
+    -0.000242,
+    42.3396,
+    0.000969,
+    -0.002646,
+    0.999996,
+    -254.019,
+    -0.423156,
+    0.906053,
+    0.002808,
+    133.7392,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:1+Saddle End:2",
+   "part": "saddle-end",
+   "top": "Cross Tubes Assembly:1",
+   "parent": "Cross Tubes Assembly:1",
+   "matrix": [
+    -0.994706,
+    -0.102765,
+    0.000242,
+    42.2289,
+    -0.000529,
+    0.002768,
+    -0.999996,
+    203.1792,
+    0.102764,
+    -0.994702,
+    -0.002808,
+    135.0229,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:1+Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:1",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Cross Tubes Assembly:1",
+   "parent": "Cross Tubes Assembly:1",
+   "matrix": [
+    -0.906056,
+    -0.423157,
+    -0.000242,
+    42.3389,
+    0.000969,
+    -0.002646,
+    0.999996,
+    -251.479,
+    -0.423156,
+    0.906053,
+    0.002808,
+    133.7464,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:1+Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:2",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Cross Tubes Assembly:1",
+   "parent": "Cross Tubes Assembly:1",
+   "matrix": [
+    -0.994706,
+    -0.102765,
+    0.000242,
+    42.2293,
+    -0.000529,
+    0.002768,
+    -0.999996,
+    201.6552,
+    0.102764,
+    -0.994702,
+    -0.002808,
+    135.0187,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:2+Cross Tubes:1",
+   "part": "cross-tubes",
+   "top": "Cross Tubes Assembly:2",
+   "parent": "Cross Tubes Assembly:2",
+   "matrix": [
+    -0.000242,
+    -1.0,
+    -3e-06,
+    -173.3389,
+    0.999996,
+    -0.000242,
+    -0.002808,
+    -25.7653,
+    0.002808,
+    -4e-06,
+    0.999996,
+    238.8276,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:2+Saddle End:1",
+   "part": "saddle-end",
+   "top": "Cross Tubes Assembly:2",
+   "parent": "Cross Tubes Assembly:2",
+   "matrix": [
+    -0.817661,
+    0.5757,
+    -0.000242,
+    -173.2836,
+    -0.001814,
+    -0.002156,
+    0.999996,
+    -254.3644,
+    0.575697,
+    0.817658,
+    0.002808,
+    238.1858,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:2+Saddle End:2",
+   "part": "saddle-end",
+   "top": "Cross Tubes Assembly:2",
+   "parent": "Cross Tubes Assembly:2",
+   "matrix": [
+    -0.817661,
+    -0.5757,
+    0.000242,
+    -173.3942,
+    -0.001814,
+    0.002156,
+    -0.999996,
+    202.8338,
+    0.575697,
+    -0.817658,
+    -0.002808,
+    239.4695,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:2+Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:1",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Cross Tubes Assembly:2",
+   "parent": "Cross Tubes Assembly:2",
+   "matrix": [
+    -0.817661,
+    0.5757,
+    -0.000242,
+    -173.2842,
+    -0.001814,
+    -0.002156,
+    0.999996,
+    -251.8244,
+    0.575697,
+    0.817658,
+    0.002808,
+    238.1929,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:2+Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:2",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Cross Tubes Assembly:2",
+   "parent": "Cross Tubes Assembly:2",
+   "matrix": [
+    -0.817661,
+    -0.5757,
+    0.000242,
+    -173.3939,
+    -0.001814,
+    0.002156,
+    -0.999996,
+    201.3098,
+    0.575697,
+    -0.817658,
+    -0.002808,
+    239.4652,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:3+Cross Tubes:1",
+   "part": "cross-tubes",
+   "top": "Cross Tubes Assembly:3",
+   "parent": "Cross Tubes Assembly:3",
+   "matrix": [
+    -0.000242,
+    -1.0,
+    0.0,
+    -246.4528,
+    0.999996,
+    -0.000242,
+    -0.002808,
+    -25.4914,
+    0.002808,
+    -0.0,
+    0.999996,
+    134.985,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:3+Saddle End:1",
+   "part": "saddle-end",
+   "top": "Cross Tubes Assembly:3",
+   "parent": "Cross Tubes Assembly:3",
+   "matrix": [
+    0.817661,
+    -0.5757,
+    -0.000242,
+    -246.3975,
+    0.001814,
+    0.002156,
+    0.999996,
+    -254.0905,
+    -0.575697,
+    -0.817658,
+    0.002808,
+    134.3432,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:3+Saddle End:2",
+   "part": "saddle-end",
+   "top": "Cross Tubes Assembly:3",
+   "parent": "Cross Tubes Assembly:3",
+   "matrix": [
+    -0.817661,
+    -0.5757,
+    0.000242,
+    -246.5081,
+    -0.001814,
+    0.002156,
+    -0.999996,
+    203.1076,
+    0.575697,
+    -0.817658,
+    -0.002808,
+    135.6269,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:3+Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:1",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Cross Tubes Assembly:3",
+   "parent": "Cross Tubes Assembly:3",
+   "matrix": [
+    0.817661,
+    -0.5757,
+    -0.000242,
+    -246.3981,
+    0.001814,
+    0.002156,
+    0.999996,
+    -251.5505,
+    -0.575697,
+    -0.817658,
+    0.002808,
+    134.3503,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Cross Tubes Assembly:3+Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:2",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Cross Tubes Assembly:3",
+   "parent": "Cross Tubes Assembly:3",
+   "matrix": [
+    -0.817661,
+    -0.5757,
+    0.000242,
+    -246.5077,
+    -0.001814,
+    0.002156,
+    -0.999996,
+    201.5837,
+    0.575697,
+    -0.817658,
+    -0.002808,
+    135.6226,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Side Tubes:1",
+   "part": "side-tubes",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.995965,
+    -0.000242,
+    0.08974,
+    -323.7113,
+    0.000493,
+    0.999996,
+    -0.002775,
+    218.9465,
+    -0.089739,
+    0.002808,
+    0.995961,
+    -84.2757,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Flat End:1",
+   "part": "flat-end",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.995965,
+    -0.000242,
+    0.08974,
+    -323.7113,
+    0.000493,
+    0.999996,
+    -0.002775,
+    218.9465,
+    -0.089739,
+    0.002808,
+    0.995961,
+    -84.2757,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Wheel Forks:1",
+   "part": "wheel-forks",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.303199,
+    0.948692,
+    0.08974,
+    -418.7467,
+    -0.952456,
+    0.304664,
+    -0.002775,
+    191.8252,
+    -0.029973,
+    -0.084632,
+    0.995961,
+    -183.7914,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a8a0d9",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Plain Washer ASME B18.22M - 12 N Steel 100 HV Plain:1",
+   "part": "plain-washer-asme-b18-22m-12-n-steel-100-hv-plain",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.303199,
+    -0.948692,
+    -0.08974,
+    -324.2827,
+    -0.952456,
+    -0.304664,
+    0.002775,
+    218.9641,
+    -0.029973,
+    0.084632,
+    -0.995961,
+    -90.617,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:1",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.303199,
+    -0.948692,
+    -0.08974,
+    -324.5339,
+    -0.952456,
+    -0.304664,
+    0.002775,
+    218.9719,
+    -0.029973,
+    0.084632,
+    -0.995961,
+    -93.4057,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Handle Tubes:1",
+   "part": "handle-tubes",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.817661,
+    -0.000242,
+    0.5757,
+    -209.9549,
+    0.001814,
+    0.999996,
+    -0.002156,
+    218.2106,
+    -0.575697,
+    0.002808,
+    0.817658,
+    187.591,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Hinge slot:1",
+   "part": "hinge-slot",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.817661,
+    0.000242,
+    -0.5757,
+    -85.6582,
+    0.001814,
+    -0.999996,
+    0.002156,
+    205.0451,
+    -0.575697,
+    -0.002808,
+    -0.817658,
+    364.0878,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:1+Hinge slot:2",
+   "part": "hinge-slot",
+   "top": "Front Tubes Assembly:1",
+   "parent": "Front Tubes Assembly:1",
+   "matrix": [
+    0.817661,
+    -0.000242,
+    0.5757,
+    -85.6643,
+    0.001814,
+    0.999996,
+    -0.002156,
+    230.445,
+    -0.575697,
+    0.002808,
+    0.817658,
+    364.1591,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:2",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:2",
+   "parent": null,
+   "matrix": [
+    1.0,
+    -0.0,
+    -0.000242,
+    -173.401,
+    0.000242,
+    0.002808,
+    0.999996,
+    230.7737,
+    0.0,
+    -0.999996,
+    0.002808,
+    239.5479,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Side Tubes:1",
+   "part": "side-tubes",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    0.995965,
+    -0.000242,
+    0.08974,
+    -323.5933,
+    0.000493,
+    0.999996,
+    -0.002775,
+    -268.7316,
+    -0.089739,
+    0.002808,
+    0.995961,
+    -85.645,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Flat End:1",
+   "part": "flat-end",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    0.942558,
+    -0.321762,
+    0.08974,
+    -323.5933,
+    0.323301,
+    0.946292,
+    -0.002775,
+    -268.7316,
+    -0.084028,
+    0.031628,
+    0.995961,
+    -85.645,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Wheel Forks:1",
+   "part": "wheel-forks",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    -0.052238,
+    0.994594,
+    0.08974,
+    -422.7598,
+    -0.998633,
+    -0.052199,
+    -0.002775,
+    -263.7352,
+    0.001925,
+    -0.089762,
+    0.995961,
+    -184.6989,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a8a0d9",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Plain Washer ASME B18.22M - 12 N Steel 100 HV Plain:1",
+   "part": "plain-washer-asme-b18-22m-12-n-steel-100-hv-plain",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    -0.052238,
+    -0.994594,
+    -0.08974,
+    -324.1647,
+    -0.998633,
+    0.052199,
+    0.002775,
+    -268.7139,
+    0.001925,
+    0.089762,
+    -0.995961,
+    -91.9863,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:1",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    -0.052238,
+    -0.994594,
+    -0.08974,
+    -324.4159,
+    -0.998633,
+    0.052199,
+    0.002775,
+    -268.7062,
+    0.001925,
+    0.089762,
+    -0.995961,
+    -94.7749,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Handle Tubes:1",
+   "part": "handle-tubes",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    0.817661,
+    -0.000242,
+    0.5757,
+    -209.8369,
+    0.001814,
+    0.999996,
+    -0.002156,
+    -269.4674,
+    -0.575697,
+    0.002808,
+    0.817658,
+    186.2217,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Hinge slot:1",
+   "part": "hinge-slot",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    0.817661,
+    0.000242,
+    -0.5757,
+    -85.5402,
+    0.001814,
+    -0.999996,
+    0.002156,
+    -282.633,
+    -0.575697,
+    -0.002808,
+    -0.817658,
+    362.7185,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Front Tubes Assembly:2+Hinge slot:2",
+   "part": "hinge-slot",
+   "top": "Front Tubes Assembly:2",
+   "parent": "Front Tubes Assembly:2",
+   "matrix": [
+    0.817661,
+    -0.000242,
+    0.5757,
+    -85.5463,
+    0.001814,
+    0.999996,
+    -0.002156,
+    -257.2331,
+    -0.575697,
+    0.002808,
+    0.817658,
+    362.7898,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:3",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:3",
+   "parent": null,
+   "matrix": [
+    0.91298,
+    0.408004,
+    0.000242,
+    -173.2767,
+    0.001366,
+    -0.002465,
+    -0.999996,
+    -282.7837,
+    -0.408001,
+    0.912977,
+    -0.002808,
+    238.106,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:4",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:4",
+   "parent": null,
+   "matrix": [
+    0.969325,
+    0.245783,
+    0.000242,
+    -246.3909,
+    0.000925,
+    -0.002662,
+    -0.999996,
+    -281.2634,
+    -0.245782,
+    0.969321,
+    -0.002808,
+    134.2669,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Side Tubes:1",
+   "part": "side-tubes",
+   "top": "Side Tubes:1",
+   "parent": null,
+   "matrix": [
+    0.57309,
+    -0.000242,
+    -0.819493,
+    248.5265,
+    -0.002162,
+    0.999996,
+    -0.001807,
+    -268.3908,
+    0.81949,
+    0.002808,
+    0.573087,
+    -157.7161,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:5",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:5",
+   "parent": null,
+   "matrix": [
+    0.945795,
+    0.324765,
+    -0.000242,
+    -54.512,
+    -0.000683,
+    0.002734,
+    0.999996,
+    232.8636,
+    0.324764,
+    -0.945791,
+    0.002808,
+    342.2316,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:6",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:6",
+   "parent": null,
+   "matrix": [
+    0.91298,
+    0.408004,
+    0.000242,
+    -54.3867,
+    0.001366,
+    -0.002465,
+    -0.999996,
+    -284.9133,
+    -0.408001,
+    0.912977,
+    -0.002808,
+    340.7778,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Side Tubes:2",
+   "part": "side-tubes",
+   "top": "Side Tubes:2",
+   "parent": null,
+   "matrix": [
+    0.57309,
+    -0.000242,
+    -0.819493,
+    248.4085,
+    -0.002162,
+    0.999996,
+    -0.001807,
+    219.2873,
+    0.81949,
+    0.002808,
+    0.573087,
+    -156.3468,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffff",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:1",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:1",
+   "parent": null,
+   "matrix": [
+    0.945795,
+    -0.324765,
+    0.000242,
+    -54.5049,
+    -0.000683,
+    -0.002734,
+    -0.999996,
+    203.5267,
+    0.324764,
+    0.945791,
+    -0.002808,
+    342.1492,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:4",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:4",
+   "parent": null,
+   "matrix": [
+    0.817661,
+    -0.5757,
+    -0.000242,
+    -54.3938,
+    0.001814,
+    0.002156,
+    0.999996,
+    -255.5764,
+    -0.575697,
+    -0.817658,
+    0.002808,
+    340.8602,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Configuration 1:1",
+   "part": "configuration-1",
+   "top": "Configuration 1:1",
+   "parent": null,
+   "matrix": [
+    0.952884,
+    -0.303199,
+    0.00911,
+    -418.7376,
+    0.303336,
+    0.952456,
+    -0.028555,
+    191.7966,
+    -1.9e-05,
+    0.029973,
+    0.999551,
+    -183.7923,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#191919",
+   "visible": true
+  },
+  {
+   "path": "Configuration 1:2",
+   "part": "configuration-1",
+   "top": "Configuration 1:2",
+   "parent": null,
+   "matrix": [
+    -0.998635,
+    -0.052238,
+    0.000101,
+    -422.7614,
+    0.052238,
+    -0.998633,
+    0.001922,
+    -263.7652,
+    0.0,
+    0.001925,
+    0.999998,
+    -184.6989,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#191919",
+   "visible": true
+  },
+  {
+   "path": "Configuration 1:3",
+   "part": "configuration-1",
+   "top": "Configuration 1:3",
+   "parent": null,
+   "matrix": [
+    0.040587,
+    -0.000242,
+    -0.999176,
+    237.9929,
+    -0.002796,
+    0.999996,
+    -0.000356,
+    252.5642,
+    0.999172,
+    0.002808,
+    0.040587,
+    -148.9751,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#191919",
+   "visible": true
+  },
+  {
+   "path": "Configuration 1:4",
+   "part": "configuration-1",
+   "top": "Configuration 1:4",
+   "parent": null,
+   "matrix": [
+    0.75275,
+    -0.000242,
+    -0.658307,
+    238.1266,
+    -0.001666,
+    0.999996,
+    -0.002273,
+    -300.1136,
+    0.658305,
+    0.002808,
+    0.752747,
+    -150.5269,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#191919",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:2",
+   "part": "hex-bolt-ansi-b18-2-1-1-4-20-unc-x-3-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:2",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    -0.994594,
+    -0.052238,
+    -424.6179,
+    -0.002775,
+    0.052199,
+    -0.998633,
+    -299.2566,
+    0.995961,
+    0.089762,
+    0.001925,
+    -184.6305,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:3",
+   "part": "hex-bolt-ansi-b18-2-1-1-4-20-unc-x-3-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:3",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    0.948692,
+    -0.303199,
+    -429.5315,
+    -0.002775,
+    0.304664,
+    0.952456,
+    225.704,
+    0.995961,
+    -0.084632,
+    0.029973,
+    -182.7252,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:1",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:1",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    -0.948692,
+    0.303199,
+    -407.9619,
+    -0.002775,
+    -0.304664,
+    -0.952456,
+    157.9463,
+    0.995961,
+    0.084632,
+    -0.029973,
+    -184.8575,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:2",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:2",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    0.994594,
+    0.052238,
+    -420.9018,
+    -0.002775,
+    -0.052199,
+    0.998633,
+    -228.2138,
+    0.995961,
+    -0.089762,
+    -0.001925,
+    -184.7674,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:1",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:1",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    0.948692,
+    -0.303199,
+    -429.0463,
+    -0.002775,
+    0.304664,
+    0.952456,
+    224.1801,
+    0.995961,
+    -0.084632,
+    0.029973,
+    -182.7732,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:2",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:2",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    -0.948692,
+    0.303199,
+    -408.447,
+    -0.002775,
+    -0.304664,
+    -0.952456,
+    159.4702,
+    0.995961,
+    0.084632,
+    -0.029973,
+    -184.8095,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:3",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:3",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    0.994594,
+    0.052238,
+    -420.9853,
+    -0.002775,
+    -0.052199,
+    0.998633,
+    -229.8116,
+    0.995961,
+    -0.089762,
+    -0.001925,
+    -184.7643,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:4",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:4",
+   "parent": null,
+   "matrix": [
+    0.08974,
+    -0.994594,
+    -0.052238,
+    -424.5344,
+    -0.002775,
+    0.052199,
+    -0.998633,
+    -297.6588,
+    0.995961,
+    0.089762,
+    0.001925,
+    -184.6335,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:4",
+   "part": "hex-bolt-ansi-b18-2-1-1-4-20-unc-x-3-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:4",
+   "parent": null,
+   "matrix": [
+    0.997374,
+    -0.072419,
+    0.000242,
+    238.1312,
+    3.8e-05,
+    -0.002818,
+    -0.999996,
+    -319.1136,
+    0.072419,
+    0.99737,
+    -0.002808,
+    -150.5802,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:5",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:5",
+   "parent": null,
+   "matrix": [
+    0.997374,
+    -0.072419,
+    0.000242,
+    238.1155,
+    3.8e-05,
+    -0.002818,
+    -0.999996,
+    -254.1138,
+    0.072419,
+    0.99737,
+    -0.002808,
+    -150.3977,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:3",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:3",
+   "parent": null,
+   "matrix": [
+    0.997374,
+    0.072419,
+    -0.000242,
+    238.1155,
+    3.8e-05,
+    0.002818,
+    0.999996,
+    -254.1138,
+    0.072419,
+    -0.99737,
+    0.002808,
+    -150.3977,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:5",
+   "part": "hex-bolt-ansi-b18-2-1-1-4-20-unc-x-3-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 1/4-20 UNC x 3 Steel Grade 2 Plain:5",
+   "parent": null,
+   "matrix": [
+    0.040587,
+    0.999176,
+    -0.000242,
+    237.9883,
+    -0.002796,
+    0.000356,
+    0.999996,
+    271.5641,
+    0.999172,
+    -0.040587,
+    0.002808,
+    -148.9218,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:6",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:6",
+   "parent": null,
+   "matrix": [
+    0.75275,
+    0.658307,
+    -0.000242,
+    238.1221,
+    -0.001666,
+    0.002273,
+    0.999996,
+    -281.1137,
+    0.658305,
+    -0.752747,
+    0.002808,
+    -150.4735,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:7",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:7",
+   "parent": null,
+   "matrix": [
+    0.039008,
+    0.999239,
+    -0.000242,
+    42.2222,
+    -0.002796,
+    0.000351,
+    0.999996,
+    231.1191,
+    0.999235,
+    -0.039007,
+    0.002808,
+    135.1014,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:8",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:8",
+   "parent": null,
+   "matrix": [
+    -0.029724,
+    -0.999558,
+    0.000242,
+    42.3463,
+    -0.002814,
+    -0.000158,
+    -0.999996,
+    -281.9589,
+    0.999554,
+    -0.029724,
+    -0.002808,
+    133.6608,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:7",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:7",
+   "parent": null,
+   "matrix": [
+    0.040587,
+    -0.999176,
+    0.000242,
+    237.9975,
+    -0.002796,
+    -0.000356,
+    -0.999996,
+    233.5643,
+    0.999172,
+    0.040587,
+    -0.002808,
+    -149.0284,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:9",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:9",
+   "parent": null,
+   "matrix": [
+    -0.040587,
+    0.999176,
+    0.000242,
+    237.9979,
+    0.002796,
+    0.000356,
+    -0.999996,
+    231.9643,
+    -0.999172,
+    -0.040587,
+    -0.002808,
+    -149.0329,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:10",
+   "part": "washer-din-433-1-6-4-a-steel-100-hv-plain",
+   "top": "Washer DIN 433-1 - 6.4 - A Steel 100 HV Plain:10",
+   "parent": null,
+   "matrix": [
+    0.25307,
+    -0.967448,
+    0.000242,
+    238.004,
+    -0.002655,
+    -0.000945,
+    -0.999996,
+    206.5644,
+    0.967444,
+    0.253068,
+    -0.002808,
+    -149.1043,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#cbcbcb",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:4",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:4",
+   "parent": null,
+   "matrix": [
+    -0.998502,
+    0.054715,
+    -0.000242,
+    238.0056,
+    -0.000395,
+    -0.00279,
+    0.999996,
+    200.0622,
+    0.054714,
+    0.998498,
+    0.002808,
+    -149.1225,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Fold Bracket L:1+Bracket B:1",
+   "part": "bracket-b",
+   "top": "Fold Bracket L:1",
+   "parent": "Fold Bracket L:1",
+   "matrix": [
+    0.999271,
+    -0.000242,
+    -0.038183,
+    -103.8915,
+    0.000135,
+    0.999996,
+    -0.002815,
+    233.0158,
+    0.038184,
+    0.002808,
+    0.999267,
+    12.4003,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Fold Bracket L:1+Bracket A L:1",
+   "part": "bracket-a-l",
+   "top": "Fold Bracket L:1",
+   "parent": "Fold Bracket L:1",
+   "matrix": [
+    -0.999271,
+    -0.000242,
+    0.038183,
+    -315.7372,
+    -0.000135,
+    0.999996,
+    0.002815,
+    234.5747,
+    -0.038184,
+    0.002808,
+    -0.999267,
+    4.3098,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:10",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:10",
+   "parent": null,
+   "matrix": [
+    -0.999271,
+    -0.038183,
+    -0.000242,
+    -315.7372,
+    -0.000135,
+    -0.002815,
+    0.999996,
+    234.5747,
+    -0.038184,
+    0.999267,
+    0.002808,
+    4.3098,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:9",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:9",
+   "parent": null,
+   "matrix": [
+    0.999271,
+    0.038183,
+    -0.000242,
+    95.9627,
+    0.000135,
+    0.002815,
+    0.999996,
+    233.0427,
+    0.038184,
+    -0.999267,
+    0.002808,
+    20.0372,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:5",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:5",
+   "parent": null,
+   "matrix": [
+    -0.999271,
+    0.038183,
+    0.000242,
+    -315.7303,
+    -0.000135,
+    0.002815,
+    -0.999996,
+    205.9998,
+    -0.038184,
+    -0.999267,
+    -0.002808,
+    4.2296,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:6",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:6",
+   "parent": null,
+   "matrix": [
+    0.999271,
+    -0.038183,
+    0.000242,
+    95.9692,
+    0.000135,
+    -0.002815,
+    -0.999996,
+    206.0553,
+    0.038184,
+    0.999267,
+    -0.002808,
+    19.9614,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Fold Bracket R:1+Bracket B:1",
+   "part": "bracket-b",
+   "top": "Fold Bracket R:1",
+   "parent": "Fold Bracket R:1",
+   "matrix": [
+    -0.999271,
+    -0.000242,
+    0.038183,
+    96.0872,
+    -0.000135,
+    0.999996,
+    0.002815,
+    -281.6228,
+    -0.038184,
+    0.002808,
+    -0.999267,
+    18.5921,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Fold Bracket R:1+Bracket A R:1",
+   "part": "bracket-a-r",
+   "top": "Fold Bracket R:1",
+   "parent": "Fold Bracket R:1",
+   "matrix": [
+    0.999271,
+    0.000242,
+    0.038183,
+    -315.6115,
+    0.000135,
+    -0.999996,
+    0.002815,
+    -284.8532,
+    0.038184,
+    -0.002808,
+    -0.999267,
+    2.8514,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:12",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:12",
+   "parent": null,
+   "matrix": [
+    0.999271,
+    -0.038183,
+    0.000242,
+    -315.6115,
+    0.000135,
+    -0.002815,
+    -0.999996,
+    -284.8532,
+    0.038184,
+    0.999267,
+    -0.002808,
+    2.8514,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:11",
+   "part": "hex-bolt-ansi-b18-2-1-3-8-16-unc-x-1-5-steel-grade-2-plain",
+   "top": "Hex Bolt ANSI B18.2.1 - 3/8-16 UNC x 1.5 Steel Grade 2 Plain:11",
+   "parent": null,
+   "matrix": [
+    -0.999271,
+    0.038183,
+    0.000242,
+    96.0876,
+    -0.000135,
+    0.002815,
+    -0.999996,
+    -283.2103,
+    -0.038184,
+    -0.999267,
+    -0.002808,
+    18.5876,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:5",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:5",
+   "parent": null,
+   "matrix": [
+    -0.999271,
+    -0.038183,
+    -0.000242,
+    96.0872,
+    -0.000135,
+    -0.002815,
+    0.999996,
+    -281.6228,
+    -0.038184,
+    0.999267,
+    0.002808,
+    18.5921,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:6",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:6",
+   "parent": null,
+   "matrix": [
+    0.999271,
+    -0.038183,
+    0.000242,
+    -103.7662,
+    0.000135,
+    -0.002815,
+    -0.999996,
+    -284.8247,
+    0.038184,
+    0.999267,
+    -0.002808,
+    10.9464,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:7",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:7",
+   "parent": null,
+   "matrix": [
+    -0.265261,
+    -0.964177,
+    0.000242,
+    96.0795,
+    -0.002771,
+    0.000511,
+    -0.999996,
+    -249.6951,
+    0.964173,
+    -0.265261,
+    -0.002808,
+    18.6817,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:8",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-3-8-16-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 3/8-16 Steel Grade 2H Plain:8",
+   "parent": null,
+   "matrix": [
+    -0.991948,
+    0.126645,
+    0.000242,
+    -315.62,
+    0.000116,
+    0.002816,
+    -0.999996,
+    -249.7506,
+    -0.126645,
+    -0.991944,
+    -0.002808,
+    2.9499,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Handlebar:1",
+   "part": "handlebar",
+   "top": "Handlebar:1",
+   "parent": null,
+   "matrix": [
+    0.418308,
+    -0.907401,
+    0.040511,
+    147.2619,
+    -0.09433,
+    0.00096,
+    0.995541,
+    217.1252,
+    -0.903394,
+    -0.420264,
+    -0.085193,
+    604.9637,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#caafff",
+   "visible": true
+  },
+  {
+   "path": "Handlebar:2",
+   "part": "handlebar",
+   "top": "Handlebar:2",
+   "parent": null,
+   "matrix": [
+    -0.41857,
+    -0.907401,
+    -0.037713,
+    147.3799,
+    0.08767,
+    0.00096,
+    -0.996149,
+    -270.5529,
+    0.903943,
+    -0.420264,
+    0.07915,
+    603.5944,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#caafff",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:7",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:7",
+   "parent": null,
+   "matrix": [
+    -0.999271,
+    -0.038183,
+    -0.000242,
+    -103.8918,
+    -0.000135,
+    -0.002815,
+    0.999996,
+    234.6033,
+    -0.038184,
+    0.999267,
+    0.002808,
+    12.4048,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Hinge Threaded Rod:1",
+   "part": "hinge-threaded-rod",
+   "top": "Hinge Threaded Rod:1",
+   "parent": null,
+   "matrix": [
+    -0.000242,
+    -1.0,
+    0.0,
+    -103.7644,
+    0.999996,
+    -0.000242,
+    -0.002808,
+    -291.8925,
+    0.002808,
+    -0.0,
+    0.999996,
+    10.9265,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 6:1",
+   "part": "turn-knob-6",
+   "top": "Turn Knob 6:1",
+   "parent": null,
+   "matrix": [
+    -0.408004,
+    0.91298,
+    0.000242,
+    -54.3901,
+    0.002465,
+    0.001366,
+    -0.999996,
+    -288.8705,
+    -0.912977,
+    -0.408001,
+    -0.002808,
+    340.7726,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a8a0d9",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 2 Copy:1",
+   "part": "turn-knob-2-copy",
+   "top": "Turn Knob 2 Copy:1",
+   "parent": null,
+   "matrix": [
+    0.324765,
+    -0.945795,
+    -0.000242,
+    -54.5121,
+    0.002734,
+    0.000683,
+    0.999996,
+    233.3236,
+    -0.945791,
+    -0.324764,
+    0.002808,
+    342.2329,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffbc",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 1:1",
+   "part": "turn-knob-1",
+   "top": "Turn Knob 1:1",
+   "parent": null,
+   "matrix": [
+    -0.0,
+    -1.0,
+    -0.000242,
+    -173.4026,
+    0.002808,
+    -0.000242,
+    0.999996,
+    237.5836,
+    -0.999996,
+    -0.0,
+    0.002808,
+    239.5671,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ff6370",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 1 Copy:1",
+   "part": "turn-knob-1-copy",
+   "top": "Turn Knob 1 Copy:1",
+   "parent": null,
+   "matrix": [
+    -0.0,
+    -1.0,
+    -0.000242,
+    -246.515,
+    0.002808,
+    -0.000242,
+    0.999996,
+    231.7568,
+    -0.999996,
+    -0.0,
+    0.002808,
+    135.7073,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffbc",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 2 Copy:1",
+   "part": "turn-knob-2-copy-2",
+   "top": "Turn Knob 2 Copy:1",
+   "parent": null,
+   "matrix": [
+    0.999239,
+    -0.039008,
+    -0.000242,
+    42.2219,
+    0.000351,
+    0.002796,
+    0.999996,
+    232.2091,
+    -0.039007,
+    -0.999235,
+    0.002808,
+    135.1044,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#c9bcff",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 4:1",
+   "part": "turn-knob-4",
+   "top": "Turn Knob 4:1",
+   "parent": null,
+   "matrix": [
+    -0.038183,
+    0.999271,
+    -0.000242,
+    -315.7395,
+    -0.002815,
+    0.000135,
+    0.999996,
+    243.9247,
+    0.999267,
+    0.038184,
+    0.002808,
+    4.336,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#f7b7ff",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 5:1",
+   "part": "turn-knob-5",
+   "top": "Turn Knob 5:1",
+   "parent": null,
+   "matrix": [
+    0.038183,
+    -0.999271,
+    -0.000242,
+    95.9626,
+    0.002815,
+    -0.000135,
+    0.999996,
+    233.5027,
+    -0.999267,
+    -0.038184,
+    0.002808,
+    20.0384,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 1:2",
+   "part": "turn-knob-1",
+   "top": "Turn Knob 1:2",
+   "parent": null,
+   "matrix": [
+    0.408004,
+    -0.91298,
+    0.000242,
+    -173.2826,
+    -0.002465,
+    -0.001366,
+    -0.999996,
+    -288.0983,
+    0.912977,
+    0.408001,
+    -0.002808,
+    238.1738,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ff6370",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 1 Copy:2",
+   "part": "turn-knob-1-copy",
+   "top": "Turn Knob 1 Copy:2",
+   "parent": null,
+   "matrix": [
+    0.245783,
+    -0.969325,
+    0.000242,
+    -246.398,
+    -0.002662,
+    -0.000925,
+    -0.999996,
+    -281.7237,
+    0.969321,
+    0.245782,
+    -0.002808,
+    134.349,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#ffffbc",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 2 Copy:2",
+   "part": "turn-knob-2-copy-2",
+   "top": "Turn Knob 2 Copy:2",
+   "parent": null,
+   "matrix": [
+    -0.999654,
+    0.026303,
+    0.000242,
+    42.3466,
+    -0.000168,
+    0.002813,
+    -0.999996,
+    -283.0489,
+    -0.026303,
+    -0.99965,
+    -0.002808,
+    133.6577,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#c9bcff",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 4:2",
+   "part": "turn-knob-4",
+   "top": "Turn Knob 4:2",
+   "parent": null,
+   "matrix": [
+    -0.038183,
+    -0.999271,
+    0.000242,
+    -315.6093,
+    -0.002815,
+    -0.000135,
+    -0.999996,
+    -294.2032,
+    0.999267,
+    -0.038184,
+    -0.002808,
+    2.8251,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#f7b7ff",
+   "visible": true
+  },
+  {
+   "path": "Turn Knob 5:2",
+   "part": "turn-knob-5",
+   "top": "Turn Knob 5:2",
+   "parent": null,
+   "matrix": [
+    0.038183,
+    0.999271,
+    0.000242,
+    96.0877,
+    0.002815,
+    0.000135,
+    -0.999996,
+    -283.6703,
+    -0.999267,
+    0.038184,
+    -0.002808,
+    18.5863,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:8",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:8",
+   "parent": null,
+   "matrix": [
+    -0.999271,
+    -0.038183,
+    -0.000242,
+    -103.8918,
+    -0.000135,
+    -0.002815,
+    0.999996,
+    226.5,
+    -0.038184,
+    0.999267,
+    0.002808,
+    12.4048,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  },
+  {
+   "path": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:9",
+   "part": "chamfered-bottom-hex-machine-screw-nut-asme-b18-6-3-1-4-20-steel-grade-2h-plain",
+   "top": "Chamfered Bottom Hex Machine Screw Nut ASME B18.6.3 - 1/4-20 Steel Grade 2H Plain:9",
+   "parent": null,
+   "matrix": [
+    -0.999271,
+    -0.038183,
+    -0.000242,
+    -103.7662,
+    -0.000135,
+    -0.002815,
+    0.999996,
+    -281.6,
+    -0.038184,
+    0.999267,
+    0.002808,
+    10.9464,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "colour": "#a0a0a0",
+   "visible": true
+  }
+ ],
+ "revolutes": [
+  {
+   "name": "Revolute 3",
+   "context": "Fold Bracket L:1",
+   "one": "Fold Bracket L:1+Bracket A L:1",
+   "two": "Fold Bracket L:1+Bracket B:1",
+   "origin": [
+    -103.891,
+    233.016,
+    12.4
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "value": 0.0,
+   "min": 0.0,
+   "max": 2.0943951023931953
+  },
+  {
+   "name": "Revolute 4",
+   "context": "Fold Bracket R:1",
+   "one": "Fold Bracket R:1+Bracket B:1",
+   "two": "Fold Bracket R:1+Bracket A R:1",
+   "origin": [
+    -103.767,
+    -283.237,
+    10.951
+   ],
+   "axis": [
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "value": 0.0,
+   "min": 4.1887902047863905,
+   "max": 6.283185307179586
+  }
+ ]
+}
